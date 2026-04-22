@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+        <link rel="stylesheet" href="style.css">
+        <title>Fit Club</title>
+    </head>
+    <body>
+
+        <!-- Header Section Code-->
+
+        <header>
+            <a href="#home" class="logo">Fit <span>Club </span></a>
+
+            <div class='bx bx-menu' id="menu-icon"></div>
+
+            <ul class="navbar">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#plans">Pricing</a></li>
+                <li><a href="#review">Review</a></li>
+            </ul>
+
+            <div class="top-btn">
+                <a href="#" class="nav-btn">Join Us</a>
+            </div>
+        </header>
+
+        <!-- Home Section Code -->
+         <section class="home" id="home">
+            <div class="home-content" data-aos="zoom-in">
+
+                <h3>Build Your</h3>
+                <h1>Dream Physique</h1>
+                <h3><span class="multiple-text"></span></h3>
+
+                <p>Transform your body, boost your confidence, and build a healthier lifestyle with us. Whether you’re just beginning your fitness journey or pushing toward new personal records, our gym is designed to support you every step of the way.</p>
+                <a href="#" class="nav-btn">Get Started</a>
+
+            </div>
+
+            <div class="home-img" data-aos="zoom-in">
+                <img src="Assests/heroImage.png" alt="Home Image">
+            </div>
+         </section>
+
+         <!--Services section code-->
+         <section class="services" id="services">
+            <h2 class="heading" data-aos="zoom-in-down">Our <span>Services</span></h2>
+
+            <div class="services-content" data-aos="zoom-in-up">
+                <div class="row" onclick="openServiceDetail('physical')">
+                    <img src="Assests/image1.jpg" alt="">
+
+                    <h4>Physical Fitness</h4>
+                </div>
+
+                <div class="row" onclick="openServiceDetail('weightgain')">
+                    <img src="Assests/image2.jpg" alt="">
+
+                    <h4>Weight Gain</h4>
+                </div>
+
+                <div class="row" onclick="openServiceDetail('strength')">
+                    <img src="Assests/image3.jpg" alt="">
+
+                    <h4>Strength</h4>
+                </div>
+
+                <div class="row" onclick="openServiceDetail('fatloss')">
+                    <img src="Assests/image4.jpg" alt="">
+
+                    <h4>Fat Loss</h4>
+                </div>
+
+                <div class="row" onclick="openServiceDetail('lifting')">
+                    <img src="Assests/image5.jpg" alt="">
+
+                    <h4>Weight Lifting</h4>
+                </div>
+
+                <div class="row" onclick="openServiceDetail('running')">
+                    <img src="Assests/about.jpg" alt="">
+
+                    <h4>Running</h4>
+                </div>
+            </div>
+         </section>
+
+         <!-- About Section Code  -->
+        <section class="about" id="about">
+            <div class="about-img" data-aos="zoom-in-down">
+                <img src="Assests/about.jpg" alt="">
+            </div>
+
+            <div class="about-content" data-aos="zoom-in-up">
+                <h2 class="heading">Why Choose Us?</h2>
+
+                <p>Our Diverse memebership base create a friendly and supportive atmospherre, where you can make friends and stay motivated.</p>
+                <p>Train with modern, well-maintained machines and free weights designed to give you the best workout experience.</p>
+                <p>We offer affordable and flexible packages to suit your schedule and fitness goals—no matter where you’re starting from.</p>
+                <p>Your health matters. Our gym is hygienic, spacious, and designed to give you a comfortable training experience.</p>
+                
+                <a href="#" class="btn">Book a Free Class</a>
+            </div>
+        </section>
+
+        <!-- Pricing Section Code -->
+         <section class="plans" id="plans">
+            <h2 class="heading" data-aos="zoom-in-down">Our <span>Plans</span></h2>
+
+            <div class="plans-content" data-aos="zoom-in-up">
+
+                <div class="box">
+                    <h3>BASIC</h3>
+                    <h2><span>$20/Month</span></h2>
+                    <ul>
+                        <li>Smart Workout Plan</li>
+                        <li>At Home Workout</li>
+                    </ul>
+                    <a href="#">
+                        Join Now
+                        <i class='bx bx-right-arrow-alt'></i>
+                    </a>
+                </div>
+
+                <div class="box">
+                    <h3>PRO</h3>
+                    <h2><span>$30/Month</span></h2>
+                    <ul>
+                        <li>Pro GYMs</li>
+                        <li>Smart Workout Plan</li>
+                        <li>At Home Workout</li>
+                    </ul>
+                    <a href="#">
+                        Join Now
+                        <i class='bx bx-right-arrow-alt'></i>
+                    </a>
+                </div>
+
+                <div class="box">
+                    <h3>PREMIUM</h3>
+                    <h2><span>$50/Month</span></h2>
+                    <ul>
+                        <li>ELITE GYMs and Classes</li>
+                        <li>Pro GYMs</li>
+                        <li>Smart Workout Plan</li>
+                        <li>At Home Workout</li>
+                        <li>Personal Training</li>
+                    </ul>
+                    <a href="#">
+                        Join Now
+                        <i class='bx bx-right-arrow-alt'></i>
+                    </a>
+                </div>
+
+            </div>
+         </section>
+
+         <!-- Review Section Code -->
+          <section class="review" id="review">
+            <div class="review-box">
+                <h2 class="heading" data-aos="zoom-in-down">Client <span>Reviews</span></h2>
+
+                <div class="wrapper" data-aos="zoom-in-up">
+                    <div class="review-item">
+                        <img src="Assests/1.jpg" alt="">
+                        <h2>Sahil</h2>
+                        <div class="rating">
+                                <i class='bx bxs-star' id="Star"></i>
+                                <i class='bx bxs-star' id="Star"></i>
+                                <i class='bx bxs-star' id="Star"></i>
+                                <i class='bx bxs-star' id="Star"></i>
+                                <i class='bx bxs-star' id="Star"></i>
+                        </div>
+
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Impedit eos quae dicta fugit.</p>
+
+                    </div>
+
+                    <div class="review-item">
+                        <img src="Assests/2.jpg" alt="">
+                        <h2>Vineet</h2>
+                        <div class="rating">
+                                <i class='bx bxs-star' id="Star"></i>
+                                <i class='bx bxs-star' id="Star"></i>
+                                <i class='bx bxs-star' id="Star"></i>
+                                <i class='bx bxs-star' id="Star"></i>
+                        </div>
+
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Impedit eos quae dicta fugit.</p>
+
+                    </div>
+
+                    <div class="review-item">
+                        <img src="Assests/3.jpg" alt="">
+                        <h2>Abhishek</h2>
+                        <div class="rating">
+                                <i class='bx bxs-star' id="Star"></i>
+                                <i class='bx bxs-star' id="Star"></i>
+                                <i class='bx bxs-star' id="Star"></i>
+                                <i class='bx bxs-star' id="Star"></i>
+                                <i class='bx bxs-star' id="Star"></i>
+                        </div>
+
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Impedit eos quae dicta fugit.</p>
+
+                    </div>
+                </div>
+            </div>
+          </section>
+
+          <!-- Footer Section Code -->
+           <footer class="footer">
+            <div class="social">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="https://www.instagram.com/whoirfan08" target="_blank"><i class='bx bxl-instagram'></i></a>
+                <a href="https://www.linkedin.com/in/irfan-khann" target="_blank""><i class='bx bxl-linkedin'></i></a>
+            </div>
+
+            <p class="copyright">
+                &copy; Fit Club 2026 - All Rights Reserved
+            </p>
+           </footer>
+
+
+           <!-- Sign In Modal -->
+            <div id="signInModal" style="display:none; position:fixed; top:20%; left:30%; background:#111; padding:2rem; border:2px solid var(--main-color); z-index:10000;">
+                <h2>Sign In</h2>
+                <input type="email" placeholder="Enter Email" id="email" style="padding:0.5rem;"><br><br>
+                <button onclick="submitSignIn()">Submit</button>
+                <button onclick="closeSignIn()">Close</button>
+            </div>
+
+            <!-- Payment Form Modal -->
+             <div id="paymentForm" style="display:none; position:fixed; top:10%; left:25%; background:#111; padding:2rem; border:2px solid var(--main-color); z-index:10000;">
+                <h2>Complete Payment</h2>
+                <img src="Assests/qr.png" alt="PhonePe QR" style="width:200px; margin:1rem 0;">
+                <form onsubmit="submitPaymentForm(event)">
+                    <input type="text" placeholder="Full Name" required><br><br>
+                    <input type="email" placeholder="Email" required><br><br>
+                    <input type="text" placeholder="Transaction ID" required><br><br>
+                    <button type="submit">Submit</button>
+                    <button type="button" onclick="closePaymentForm()">Close</button>
+                </form>
+            </div>
+
+           <!-- JS code -->
+           <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+           <script>
+             AOS.init({
+                offset: 300,
+                duration: 1400,
+             });
+           </script>
+           <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+           <script src="script.js"></script>
+    </body>
+</html>
